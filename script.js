@@ -71,3 +71,19 @@ function showPetMessage(message) {
   window.setTimeout(function () { $(".pet-image").removeClass("excited"); }, 450);
 }
   
+
+// Load Pixel's message from a JSON file without reloading the page.
+document.querySelector('#load-data').addEventListener('click', async () => {
+  const output = document.querySelector('#data-output');
+
+  try {
+    const response = await fetch('data.json');
+    if (!response.ok) {
+      throw new Error('The data request failed.');
+    }
+    const data = await response.json();
+    output.textContent = data.message;
+  } catch (error) {
+    output.textContent = 'Sorry, the data could not be loaded.';
+  }
+});
