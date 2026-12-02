@@ -1,4 +1,7 @@
-
+img {
+  max-width: 100%;
+  height: auto;
+}
 :root { --ink: #24313a; --cream: #fffaf0; --coral: #ef715b; --blue: #bdeaf4; --navy: #284a63; }
 * { box-sizing: border-box; }
 body { align-items: center; background: linear-gradient(135deg, #c9f0f7, #fdf1d5); color: var(--ink); display: flex; font-family: Arial, Helvetica, sans-serif; justify-content: center; margin: 0; min-height: 100vh; padding: 28px; }
